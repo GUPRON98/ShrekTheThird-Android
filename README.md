@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh ShrekTheThird-v1.0.0.apk](ShrekTheThird-v1.0.0.apk)** · Android 5.0 ke atas
+**[Unduh ShrekTheThird-v1.0.0.apk](../../releases)** · Android 5.0 ke atas
 
 Shrek the Third (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
